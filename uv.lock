@@ -288,7 +288,7 @@ wheels = [
 
 [[package]]
 name = "autobisect"
-version = "9.2.3"
+version = "9.2.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "fuzzfetch" },
@@ -296,9 +296,9 @@ dependencies = [
     { name = "lithium-reducer" },
     { name = "platformdirs" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d0/81/384935c9fabf1fd669da0324c706ad9c6a37c4889454fa6df81b88cfa620/autobisect-9.2.3.tar.gz", hash = "sha256:0d68f15dce8be3658b6e1ec99b8781a91df08d46128ee2776078adec2aeb2a74", size = 929581, upload-time = "2026-10-19T18:25:32.381Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/34/a3/52415529f7076462b6b49fa962646dee5001d5f81b8d6670a0c2547b69ec/autobisect-9.2.4.tar.gz", hash = "sha256:a8cc1b81f2033e6631937f750dd3668aa21609303b4a4da7e57db85060e35632", size = 930860, upload-time = "2026-12-07T16:42:54.923Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7b/26/2015bcf5f067ad476d539cbaf1de9e10aa5f4b3315811746afd0396e2ef9/autobisect-9.2.3-py3-none-any.whl", hash = "sha256:355555ffdf032d5715998e823f15ee7e749b14e1d1b449e9bfc6fd2282da3ec7", size = 30276, upload-time = "2026-10-19T18:25:30.96Z" },
+    { url = "https://files.pythonhosted.org/packages/cb/39/934a64dd494e7de2da1969a33906fb416ab067c23845c35d48bd80422ee9/autobisect-9.2.4-py3-none-any.whl", hash = "sha256:ac8128f69f6094c2fb036c0cbd24337624719d6257c47b295be0e755be14e17d", size = 30542, upload-time = "2026-12-07T16:42:53.83Z" },
 ]
 
 [[package]]
@@ -360,8 +360,8 @@ wheels = [
 
 [[package]]
 name = "bugmon"
-version = "5.4.2"
-source = { git = "https://github.com/MozillaSecurity/bugmon.git?rev=v5.4.2#1d5b6047f12ec340e2b5cfa6022d9a27af937679" }
+version = "5.4.3"
+source = { git = "https://github.com/MozillaSecurity/bugmon.git?rev=v5.4.3#d252083c0096cad45b84dc2cb8d8bec99b5ddd01" }
 dependencies = [
     { name = "autobisect" },
     { name = "fuzzfetch" },
@@ -372,7 +372,7 @@ dependencies = [
 
 [[package]]
 name = "bugmon-tc"
-version = "5.4.1"
+version = "5.4.3"
 source = { editable = "." }
 dependencies = [
     { name = "bugmon" },
@@ -425,7 +425,7 @@ lint = [
 
 [package.metadata]
 requires-dist = [
-    { name = "bugmon", git = "https://github.com/MozillaSecurity/bugmon.git?rev=v5.4.2" },
+    { name = "bugmon", git = "https://github.com/MozillaSecurity/bugmon.git?rev=v5.4.3" },
     { name = "taskcluster", specifier = ">=30" },
 ]
 
